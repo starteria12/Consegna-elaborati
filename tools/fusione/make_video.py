@@ -136,6 +136,8 @@ def costruisci(P, base, voce_fino):
         fine = (T[fa][0] - 0.3) if fa is not None else ((scene[1]['t0'] if len(scene) > 1 else dur) - 0.3)
         tit = dict(P['titolo'], fine=round(fine, 3))
     cfg = {'dur': dur, 'titolo': tit, 'scene': scene, 'sottotitoli': subs, 'fade_out': [round(fine_voce - 0.5, 3), round(dur - 0.1, 3)]}
+    if P.get('scritte'):   # scritte in alto nel cartiglio dei sottotitoli: [{"testo": ..., "t0": s, "t1": s}] (tempi del video)
+        cfg['scritte'] = P['scritte']
     if P.get('finale'):   # cartello finale degli Shorts: la domanda e il rimando al video lungo
         F = P['finale']; d = F.get('durata', 2.5)
         cfg['finale'] = {'domanda': F['domanda'], 'riga': F.get('riga', 'LA RISPOSTA NEL VIDEO COMPLETO SU YOUTUBE'), 't0': round(dur, 3)}

@@ -332,6 +332,28 @@ function drawBanderole(g, t) {
   if (t >= s[0]) write(s, eo(seg(t, s[0], s[0] + .5)), 1);
 }
 
+// ---------------------------------------------------------------- scritte in alto (stesso cartiglio dei sottotitoli): {testo, t0, t1}
+function drawScritte(g, t) {
+  for (const Z of (CFG.scritte || [])) {
+    if (t < Z.t0 || t >= Z.t1) continue;
+    const open = eo(seg(t, Z.t0, Z.t0 + .35)) * (1 - ss(seg(t, Z.t1 - .35, Z.t1)));
+    if (open <= 0) continue;
+    g.setTransform(1, 0, 0, 1, 0, 0); g.font = SUBF();
+    const rows = wrap(g, Z.testo, W - 2 * PX - 260 * S), lh = 52 * S;
+    let wmax = 0; rows.forEach(r => wmax = Math.max(wmax, g.measureText(r).width));
+    const h = 82 * S + (rows.length - 1) * lh, cx = W / 2, cy = (V ? PY + 150 * S : PY + 90 * S) + h / 2, hw = (wmax / 2 + 60 * S) * open;
+    for (const sd of [-1, 1]) { const ex = cx + sd * hw; const tail = P2(q => { q.moveTo(ex - sd * 6 * S, cy - h / 2 + 18 * S); q.lineTo(ex + sd * 56 * S, cy - h / 2 + 28 * S); q.lineTo(ex + sd * 34 * S, cy + 4 * S); q.lineTo(ex + sd * 62 * S, cy + h / 2 + 18 * S); q.lineTo(ex - sd * 6 * S, cy + h / 2 - 6 * S); q.closePath(); });
+      g.fillStyle = '#d8c69c'; g.fill(tail); rimShade(g, tail, '#a8926a', 8 * S); g.strokeStyle = INK; g.lineWidth = 3 * S; g.lineJoin = 'round'; g.stroke(tail); }
+    const band = P2(q => { q.moveTo(cx - hw, cy - h / 2); q.bezierCurveTo(cx - hw * .4, cy - h / 2 - 9 * S, cx + hw * .4, cy - h / 2 + 8 * S, cx + hw, cy - h / 2); q.lineTo(cx + hw, cy + h / 2);
+      q.bezierCurveTo(cx + hw * .4, cy + h / 2 + 8 * S, cx - hw * .4, cy + h / 2 - 9 * S, cx - hw, cy + h / 2); q.closePath(); });
+    g.save(); g.shadowColor = 'rgba(0,0,0,.35)'; g.shadowBlur = 18 * S; g.shadowOffsetY = 6 * S; g.fillStyle = VELL; g.fill(band); g.restore();
+    g.save(); g.clip(band); g.globalAlpha = .5; g.fillStyle = g.__sp || (g.__sp = g.createPattern(SPKC, 'repeat')); g.fillRect(cx - hw, cy - h, hw * 2, h * 2); g.restore();
+    rimShade(g, band, '#c9b386', 9 * S); g.strokeStyle = INK; g.lineWidth = 3 * S; g.stroke(band);
+    g.save(); g.globalAlpha = clamp((open - .2) / .3); g.clip(band); g.textAlign = 'center'; g.textBaseline = 'alphabetic'; g.font = SUBF(); g.fillStyle = '#3e2412';
+    const y0 = cy + 14 * S - (rows.length - 1) * lh / 2; rows.forEach((r, i) => g.fillText(r, cx, y0 + i * lh)); g.restore();
+  }
+}
+
 // ---------------------------------------------------------------- cartello finale degli Shorts
 function drawFinale(g, t) {
   const F = CFG.finale, a = ss(seg(t, F.t0 - .1, F.t0 + .45));
@@ -371,7 +393,7 @@ function render(tf) {
   drawSnow(ctx, tf, snow);
   const v = ctx.createRadialGradient(W * .5, H * .46, Math.min(W, H) * .5, W / 2, H / 2, Math.max(W, H) * .6); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(10,12,40,.28)');
   ctx.fillStyle = v; ctx.fillRect(PX, PY, PW, PH);
-  if (CFG.finale && tf >= CFG.finale.t0 - .1) drawFinale(ctx, tf); else drawBanderole(ctx, tf);
+  if (CFG.finale && tf >= CFG.finale.t0 - .1) drawFinale(ctx, tf); else { drawBanderole(ctx, tf); drawScritte(ctx, tf); }
   const black = clamp(1 - ss(seg(tf, 0, .8)) + ss(seg(tf, CFG.fade_out[0], CFG.fade_out[1])));
   if (black > 0) { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(0,0,0,${black})`; ctx.fillRect(0, 0, W, H); }
 }
