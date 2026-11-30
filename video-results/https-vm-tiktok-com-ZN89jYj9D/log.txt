@@ -1,0 +1,34 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/https-vm-tiktok-com-ZN89jYj9D/video.%(ext)s https://vm.tiktok.com/ZN89jYj9D/
+[vm.tiktok] Extracting URL: https://vm.tiktok.com/ZN89jYj9D/
+[vm.tiktok] ZN89jYj9D: Downloading webpage
+[TikTok] Extracting URL: https://www.tiktok.com/@itstundealao/video/7693954418621844758?_r=1&_t=ZN-9BqSG6At6Bi
+[TikTok] 7693954418621844758: Downloading webpage
+[info] 7693954418621844758: Downloading subtitles: eng-US
+[info] 7693954418621844758: Downloading 1 format(s): bytevc1_540p_234033-1
+[info] Writing video subtitles to: /tmp/https-vm-tiktok-com-ZN89jYj9D/video.eng-US.vtt
+[download] Destination: /tmp/https-vm-tiktok-com-ZN89jYj9D/video.eng-US.vtt
+
+[download]  42.8% of    2.34KiB at  Unknown B/s ETA Unknown
+[download] 100.0% of    2.34KiB at  Unknown B/s ETA Unknown
+[download] 100% of    2.34KiB in 00:00:00 at 10.09KiB/s    
+[info] Writing video metadata as JSON to: /tmp/https-vm-tiktok-com-ZN89jYj9D/video.info.json
+[download] Destination: /tmp/https-vm-tiktok-com-ZN89jYj9D/video.mp4
+
+[download]   0.1% of    1.85MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    1.85MiB at    2.50MiB/s ETA 00:00  
+[download]   0.4% of    1.85MiB at    5.03MiB/s ETA 00:00
+[download]   0.8% of    1.85MiB at    8.75MiB/s ETA 00:00
+[download]   1.6% of    1.85MiB at  337.86KiB/s ETA 00:05
+[download]   3.3% of    1.85MiB at  679.86KiB/s ETA 00:02
+[download]   6.7% of    1.85MiB at  678.14KiB/s ETA 00:02
+[download]  13.5% of    1.85MiB at  909.88KiB/s ETA 00:01
+[download]  27.0% of    1.85MiB at    1.32MiB/s ETA 00:01
+[download]  54.1% of    1.85MiB at    2.11MiB/s ETA 00:00
+[download] 100.0% of    1.85MiB at    3.22MiB/s ETA 00:00
+[download] 100% of    1.85MiB in 00:00:01 at 1.74MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+$ ffmpeg -loglevel error -i /tmp/https-vm-tiktok-com-ZN89jYj9D/video.mp4 -vf fps=0.4534,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/https-vm-tiktok-com-ZN89jYj9D/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/https-vm-tiktok-com-ZN89jYj9D/video.mp4 -vn -ac 1 -ar 16000 /tmp/https-vm-tiktok-com-ZN89jYj9D/audio.wav
+

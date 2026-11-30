@@ -1,0 +1,33 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/https-vm-tiktok-com-ZN89jjAjA/video.%(ext)s https://vm.tiktok.com/ZN89jjAjA/
+[vm.tiktok] Extracting URL: https://vm.tiktok.com/ZN89jjAjA/
+[vm.tiktok] ZN89jjAjA: Downloading webpage
+[TikTok] Extracting URL: https://www.tiktok.com/@riccardo.belli/video/7708713705474755862?_r=1&_t=ZN-9BqSFCYP0ti
+[TikTok] 7708713705474755862: Downloading webpage
+[info] 7708713705474755862: Downloading subtitles: ita-IT
+[info] 7708713705474755862: Downloading 1 format(s): bytevc1_540p_196102-1
+[info] Writing video subtitles to: /tmp/https-vm-tiktok-com-ZN89jjAjA/video.ita-IT.vtt
+[download] Destination: /tmp/https-vm-tiktok-com-ZN89jjAjA/video.ita-IT.vtt
+
+[download]  78.4% of    1.28KiB at  Unknown B/s ETA Unknown
+[download] 100.0% of    1.28KiB at  Unknown B/s ETA Unknown
+[download] 100% of    1.28KiB in 00:00:00 at 3.14KiB/s     
+[info] Writing video metadata as JSON to: /tmp/https-vm-tiktok-com-ZN89jjAjA/video.info.json
+[download] Destination: /tmp/https-vm-tiktok-com-ZN89jjAjA/video.mp4
+
+[download]   0.1% of  991.40KiB at  Unknown B/s ETA Unknown
+[download]   0.3% of  991.40KiB at  Unknown B/s ETA Unknown
+[download]   0.7% of  991.40KiB at  Unknown B/s ETA Unknown
+[download]   1.5% of  991.40KiB at  Unknown B/s ETA Unknown
+[download]   3.1% of  991.40KiB at   27.88MiB/s ETA 00:00  
+[download]   6.4% of  991.40KiB at   11.06MiB/s ETA 00:00
+[download]  12.8% of  991.40KiB at   16.10MiB/s ETA 00:00
+[download]  25.7% of  991.40KiB at   17.81MiB/s ETA 00:00
+[download]  51.5% of  991.40KiB at   23.29MiB/s ETA 00:00
+[download] 100.0% of  991.40KiB at   32.38MiB/s ETA 00:00
+[download] 100% of  991.40KiB in 00:00:00 at 2.76MiB/s   
+WARNING: [TikTok] The extractor is attempting impersonation, but no impersonate target is available. If you encounter errors, then see  https://github.com/yt-dlp/yt-dlp#impersonation  for information on installing the required dependencies
+
+$ ffmpeg -loglevel error -i /tmp/https-vm-tiktok-com-ZN89jjAjA/video.mp4 -vf fps=0.7244,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/https-vm-tiktok-com-ZN89jjAjA/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/https-vm-tiktok-com-ZN89jjAjA/video.mp4 -vn -ac 1 -ar 16000 /tmp/https-vm-tiktok-com-ZN89jjAjA/audio.wav
+

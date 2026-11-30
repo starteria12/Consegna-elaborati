@@ -1,0 +1,14 @@
+[00:00.00 - 00:04.48] Non uso fable perché finisco i limiti, sbagliato, lo puoi usare senza bruciarti i limiti del
+[00:04.48 - 00:05.48] tuo piano.
+[00:05.48 - 00:09.52] Dentro Cloud Code c'è uno strumento che si chiama advisor, cioè il consulente e lo
+[00:09.52 - 00:10.76] attivi in 10 secondi.
+[00:10.76 - 00:15.80] Apri Cloud Code e scrivi slash advisor, gli propone dei modelli, scegli fable e prem in
+[00:15.80 - 00:16.80] vio.
+[00:16.80 - 00:21.08] Poi controlla che il modello principale della chat sia un altro, ad esempio sonnet e funziona
+[00:21.08 - 00:22.08] così.
+[00:22.08 - 00:24.88] Sui lavori difficili, Cloud chiede prima a fable che fa il piano.
+[00:24.88 - 00:29.16] Poi sonnet, ossia quello che avevi selezionato, fa il lavoro, così usi fable solo
+[00:29.16 - 00:31.64] quando serve e i tuoi limiti durano molto di più.
+[00:31.64 - 00:35.60] Al tropic l'ha misurato con opus come consulente e come advisor.
+[00:35.60 - 00:40.76] Sonnet per forma molto di più di quando lavorata solo e costa quasi il 12% in meno per ogni
+[00:40.76 - 00:41.28] lavoro.

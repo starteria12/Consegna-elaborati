@@ -1,0 +1,47 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/tps-www-facebook-com-share-v-1CTjNWww1A/video.%(ext)s https://www.facebook.com/share/v/1CTjNWww1A/
+[generic] Extracting URL: https://www.facebook.com/share/v/1CTjNWww1A/
+[generic] 1CTjNWww1A: Downloading webpage
+[redirect] Following redirect to https://www.facebook.com/reel/1146287821697774/?rdid=WBlLdJmiSYVtIOa5&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1CTjNWww1A%2F
+[facebook:reel] Extracting URL: https://www.facebook.com/reel/1146287821697774/?rdid=WBlLdJmiSYVtIOa5&share_url=https%3A%2F%2Fwww...%2Fv%2F1CTjNWww1A%2F
+[facebook] Extracting URL: https://m.facebook.com/watch/?v=1146287821697774&_rdr
+[facebook] 1146287821697774: Downloading webpage
+[info] 1146287821697774: Downloading 1 format(s): hd
+[info] There are no subtitles for the requested languages
+[info] Writing video metadata as JSON to: /tmp/tps-www-facebook-com-share-v-1CTjNWww1A/video.info.json
+[download] Destination: /tmp/tps-www-facebook-com-share-v-1CTjNWww1A/video.mp4
+
+[download]   0.0% of   71.47MiB at  Unknown B/s ETA Unknown
+[download]   0.0% of   71.47MiB at  Unknown B/s ETA Unknown
+[download]   0.0% of   71.47MiB at  Unknown B/s ETA Unknown
+[download]   0.0% of   71.47MiB at  Unknown B/s ETA Unknown
+[download]   0.0% of   71.47MiB at    4.56MiB/s ETA 00:15  
+[download]   0.1% of   71.47MiB at    5.34MiB/s ETA 00:13
+[download]   0.2% of   71.47MiB at    7.14MiB/s ETA 00:09
+[download]   0.3% of   71.47MiB at   10.21MiB/s ETA 00:06
+[download]   0.7% of   71.47MiB at   14.23MiB/s ETA 00:04
+[download]   1.4% of   71.47MiB at   23.49MiB/s ETA 00:03
+[download]   2.8% of   71.47MiB at   24.26MiB/s ETA 00:02
+[download]   5.6% of   71.47MiB at   30.09MiB/s ETA 00:02
+[download]  11.2% of   71.47MiB at   42.50MiB/s ETA 00:01
+[download]  16.8% of   71.47MiB at   54.04MiB/s ETA 00:01
+[download]  22.4% of   71.47MiB at   58.34MiB/s ETA 00:00
+[download]  28.0% of   71.47MiB at   61.53MiB/s ETA 00:00
+[download]  33.6% of   71.47MiB at   63.62MiB/s ETA 00:00
+[download]  39.2% of   71.47MiB at   64.61MiB/s ETA 00:00
+[download]  44.8% of   71.47MiB at   68.90MiB/s ETA 00:00
+[download]  50.4% of   71.47MiB at   68.48MiB/s ETA 00:00
+[download]  56.0% of   71.47MiB at   68.72MiB/s ETA 00:00
+[download]  61.6% of   71.47MiB at   71.02MiB/s ETA 00:00
+[download]  67.2% of   71.47MiB at   73.03MiB/s ETA 00:00
+[download]  72.8% of   71.47MiB at   72.64MiB/s ETA 00:00
+[download]  78.4% of   71.47MiB at   72.61MiB/s ETA 00:00
+[download]  83.9% of   71.47MiB at   72.68MiB/s ETA 00:00
+[download]  89.5% of   71.47MiB at   74.30MiB/s ETA 00:00
+[download]  95.1% of   71.47MiB at   75.29MiB/s ETA 00:00
+[download] 100.0% of   71.47MiB at   74.80MiB/s ETA 00:00
+[download] 100% of   71.47MiB in 00:00:01 at 41.25MiB/s  
+
+$ ffmpeg -loglevel error -i /tmp/tps-www-facebook-com-share-v-1CTjNWww1A/video.mp4 -vf fps=0.0792,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/tps-www-facebook-com-share-v-1CTjNWww1A/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/tps-www-facebook-com-share-v-1CTjNWww1A/video.mp4 -vn -ac 1 -ar 16000 /tmp/tps-www-facebook-com-share-v-1CTjNWww1A/audio.wav
+
