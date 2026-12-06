@@ -1,0 +1,31 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/tps-www-facebook-com-share-r-1CXcBeK6rJ/video.%(ext)s https://www.facebook.com/share/r/1CXcBeK6rJ/
+[generic] Extracting URL: https://www.facebook.com/share/r/1CXcBeK6rJ/
+[generic] 1CXcBeK6rJ: Downloading webpage
+[redirect] Following redirect to https://www.facebook.com/reel/3435942396613234?s=yWDuG2&fs=e&rdid=0UMzEwObWFqcqrIN&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1CXcBeK6rJ%2F
+[facebook:reel] Extracting URL: https://www.facebook.com/reel/3435942396613234?s=yWDuG2&fs=e&rdid=0UMzEwObWFqcqrIN&share_url=http...%2Fr%2F1CXcBeK6rJ%2F
+[facebook] Extracting URL: https://m.facebook.com/watch/?v=3435942396613234&_rdr
+[facebook] 3435942396613234: Downloading webpage
+[info] 3435942396613234: Downloading 1 format(s): hd
+[info] There are no subtitles for the requested languages
+[info] Writing video metadata as JSON to: /tmp/tps-www-facebook-com-share-r-1CXcBeK6rJ/video.info.json
+[download] Destination: /tmp/tps-www-facebook-com-share-r-1CXcBeK6rJ/video.mp4
+
+[download]   0.0% of    6.01MiB at  210.77KiB/s ETA 00:29
+[download]   0.0% of    6.01MiB at  586.15KiB/s ETA 00:10
+[download]   0.1% of    6.01MiB at    1.28MiB/s ETA 00:04
+[download]   0.2% of    6.01MiB at  336.89KiB/s ETA 00:18
+[download]   0.5% of    6.01MiB at  312.80KiB/s ETA 00:19
+[download]   1.0% of    6.01MiB at  386.26KiB/s ETA 00:15
+[download]   2.1% of    6.01MiB at  543.89KiB/s ETA 00:11
+[download]   4.1% of    6.01MiB at  829.83KiB/s ETA 00:07
+[download]   8.3% of    6.01MiB at    1.31MiB/s ETA 00:04
+[download]  16.6% of    6.01MiB at    2.18MiB/s ETA 00:02
+[download]  33.2% of    6.01MiB at    3.75MiB/s ETA 00:01
+[download]  66.5% of    6.01MiB at    6.57MiB/s ETA 00:00
+[download] 100.0% of    6.01MiB at    9.18MiB/s ETA 00:00
+[download] 100% of    6.01MiB in 00:00:01 at 5.93MiB/s   
+
+$ ffmpeg -loglevel error -i /tmp/tps-www-facebook-com-share-r-1CXcBeK6rJ/video.mp4 -vf fps=0.6539,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/tps-www-facebook-com-share-r-1CXcBeK6rJ/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/tps-www-facebook-com-share-r-1CXcBeK6rJ/video.mp4 -vn -ac 1 -ar 16000 /tmp/tps-www-facebook-com-share-r-1CXcBeK6rJ/audio.wav
+
