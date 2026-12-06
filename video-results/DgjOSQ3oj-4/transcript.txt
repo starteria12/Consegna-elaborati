@@ -1,0 +1,19 @@
+[00:00.00 - 00:06.70] I need an apology from every single one of you mother flovers that called me an idiot for saying agents were a waste of time.
+[00:06.70 - 00:09.70] And now, Anthropic is saying the same thing.
+[00:09.70 - 00:12.20] But what is it they're saying you replace it with?
+[00:12.20 - 00:23.30] There's a video from Anthropic that's going viral for over a million views right now where two AI engineers from Anthropic say don't build agents use folder structure instead.
+[00:23.30 - 00:24.80] What do you mean folder structure?
+[00:24.80 - 00:28.70] Well, about a year ago I made a video that got about two and a half million views.
+[00:28.90 - 00:36.00] And about 2,000 people commented calling me an idiot because I said Anthropic cares more about folder structure than it does agents.
+[00:36.00 - 00:45.90] But despite everyone calling me an idiot, I continued working with some of the top engineers in the world and published great repos and research papers around the concept that agents were a waste of time.
+[00:45.90 - 00:51.60] Speaking of that, if you want to actually build really good folder structure, this repo will teach you everything you need to know about it.
+[00:51.60 - 00:54.60] It's literally my public repo and you don't need to comment below.
+[00:54.60 - 00:56.00] Just freaking Google it.
+[00:56.00 - 00:56.70] It's right there.
+[00:56.70 - 00:57.40] It's public.
+[00:57.40 - 00:58.50] It's easy to find.
+[00:58.90 - 01:10.00] At the end of the day, if you watch through my hundreds of videos that I've been posting about actual engineering practices, data and building out folder structure, you'll understand it's not just because agents are a waste of time.
+[01:10.00 - 01:15.50] It's because I'm seeing the pattern that the next decade of engineering is going to look like.
+[01:15.50 - 01:22.90] And so I'm trying to teach people the fundamentals that will help them build inside of the pattern rather than get replaced by it.
+[01:23.00 - 01:31.00] So if you actually want to learn how to build for the next decade, go click me, follow, go subscribe, comment, go look at my links in my YouTube and my community.
+[01:31.00 - 01:36.30] You can actually get a lot out of what I'm saying if you pay attention to why I'm saying, not just what I'm saying.

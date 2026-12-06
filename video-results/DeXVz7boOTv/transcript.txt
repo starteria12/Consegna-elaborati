@@ -1,0 +1,10 @@
+[00:00.00 - 00:07.68] Non so se sapevi questo di Cloud Code, però in teoria dovresti usare Massimo 150K Token
+[00:07.68 - 00:14.48] Tipo che adesso li avrei già superati, infatti ho già fatto Slash Compact per ridurre a zero e riconciare da capo
+[00:14.48 - 00:24.56] Questo lo fai perché vuoi usare la parte migliore del contesto, se arrivi spesso ad usare mezzo milione, settecento milla Token ecc. si accorta di due cose
+[00:24.64 - 00:30.84] Numero uno che performa molto peggio in quelle zone lì, numero due è che comincia letteralmente a dirti di andare a dormire
+[00:30.84 - 00:38.84] quando arriva verso quel punto del context, e come se lo sapesse, automaticamente per risparmiare context comincia ad affrottare i lavori
+[00:38.84 - 00:41.24] Ecco come io lo sei tappato per evitare questo problema
+[00:41.24 - 00:47.44] Quando li faccio un prompt più grosso, tipo per revisionare il mio repo, per cambiare il codebase in maniera grossa
+[00:47.44 - 00:50.68] Per fare un grosso video editing e roba del genere, li dico
+[00:50.68 - 01:01.52] Dividiti il processo in dieci quindici step o anche cinquanta volte e li dico di farmi grillmi e di utilizzare la skill di metpokok slash handoff
+[01:01.52 - 01:08.80] Quindi fai questo, non serai dei gain di performance veramente possenti quando lavori noi ero un po' più curata con il tuo context

@@ -1,0 +1,12 @@
+[00:00.00 - 00:03.84] Opus 5.6 is about to drop and people are already setting up their YouTube agents.
+[00:03.84 - 00:09.20] It's called the YouTube agent skill, which is 11 Claude skills that run a YouTube channel on autopilot.
+[00:09.20 - 00:15.00] It finds what's working on YouTube right now, like this faceless channel that hit 14.5 million views in just two months.
+[00:15.00 - 00:20.50] The cool part is that you just give the viral command this channel's link and it ranks every video against its normal views.
+[00:20.50 - 00:23.00] So you see their first upload did 88 times that.
+[00:23.00 - 00:28.00] So you hand the top one to the script command and it'll write five hooks of 21 formulas and score them.
+[00:28.00 - 00:30.00] Then write the whole script with what goes on screen.
+[00:30.00 - 00:32.00] It creates the entire videos.
+[00:32.00 - 00:35.00] Then it writes 10 titles for that video and scores everyone.
+[00:35.00 - 00:37.00] And it even gives you a thumbnail brief for the winner.
+[00:37.00 - 00:44.00] You just paste this GitHub link into Claude to install all 11 skills, so the day Opus 5.6 drops, your system is ready to go.
+[00:44.00 - 00:46.00] Comment agent to get the full setup.

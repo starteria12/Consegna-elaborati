@@ -1,0 +1,30 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/tps-www-facebook-com-share-r-1D4P2PWY6C/video.%(ext)s https://www.facebook.com/share/r/1D4P2PWY6C/
+[generic] Extracting URL: https://www.facebook.com/share/r/1D4P2PWY6C/
+[generic] 1D4P2PWY6C: Downloading webpage
+[redirect] Following redirect to https://www.facebook.com/reel/1724750019228941?s=yWDuG2&fs=e&rdid=PRVXVx5JYaLqDHOv&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fr%2F1D4P2PWY6C%2F
+[facebook:reel] Extracting URL: https://www.facebook.com/reel/1724750019228941?s=yWDuG2&fs=e&rdid=PRVXVx5JYaLqDHOv&share_url=http...%2Fr%2F1D4P2PWY6C%2F
+[facebook] Extracting URL: https://m.facebook.com/watch/?v=1724750019228941&_rdr
+[facebook] 1724750019228941: Downloading webpage
+[info] 1724750019228941: Downloading 1 format(s): hd
+[info] There are no subtitles for the requested languages
+[info] Writing video metadata as JSON to: /tmp/tps-www-facebook-com-share-r-1D4P2PWY6C/video.info.json
+[download] Destination: /tmp/tps-www-facebook-com-share-r-1D4P2PWY6C/video.mp4
+
+[download]   0.0% of    2.95MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    2.95MiB at  194.77KiB/s ETA 00:15  
+[download]   0.2% of    2.95MiB at  440.82KiB/s ETA 00:06
+[download]   0.5% of    2.95MiB at  925.76KiB/s ETA 00:03
+[download]   1.0% of    2.95MiB at    1.38MiB/s ETA 00:02
+[download]   2.1% of    2.95MiB at    1.83MiB/s ETA 00:01
+[download]   4.2% of    2.95MiB at    2.52MiB/s ETA 00:01
+[download]   8.5% of    2.95MiB at    3.85MiB/s ETA 00:00
+[download]  16.9% of    2.95MiB at    6.12MiB/s ETA 00:00
+[download]  33.9% of    2.95MiB at   10.31MiB/s ETA 00:00
+[download]  67.8% of    2.95MiB at   17.70MiB/s ETA 00:00
+[download] 100.0% of    2.95MiB at   24.25MiB/s ETA 00:00
+[download] 100% of    2.95MiB in 00:00:00 at 16.80MiB/s  
+
+$ ffmpeg -loglevel error -i /tmp/tps-www-facebook-com-share-r-1D4P2PWY6C/video.mp4 -vf fps=0.6556,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/tps-www-facebook-com-share-r-1D4P2PWY6C/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/tps-www-facebook-com-share-r-1D4P2PWY6C/video.mp4 -vn -ac 1 -ar 16000 /tmp/tps-www-facebook-com-share-r-1D4P2PWY6C/audio.wav
+

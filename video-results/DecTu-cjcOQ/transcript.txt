@@ -1,0 +1,11 @@
+[00:00.00 - 00:05.72] Le API private le fai nascondere a club oppure ci pensi direttamente no ragazzi non puoi mandare la chiave perché
+[00:05.84 - 00:14.44] Ragazzi volete essere accherati domani ed enunciati in cinque paesi diversi perché vedete una cosa sbagliata devo salvarvi. Io l'eroe dell'Italia
+[00:14.76 - 00:20.88] allora chiave API è tipo una password la password non può andare da nessuna parte che può essere letta da qualsiasi persona
+[00:21.48 - 00:28.48] compreso la chat di club la chiave stessa s k trattino basso e poi c'è tanti numeri strani no questa qui
+[00:28.48 - 00:35.56] È privata per sempre questo qui invece è il nome della variabile e va bene lo puoi dire a clod questo qui appare per ricordi
+[00:35.56 - 00:43.80] C'è no problem. Quindi come funziona c'hai il tuo repo su v-tub c'hai il tuo super base che c'è clod cord c'è il tuo meccico computer
+[00:44.16 - 00:49.88] Quindi tu vai manualmente su versel o su netlify vai su variabili d'ambiente
+[00:50.52 - 00:52.00] environment variables
+[00:52.00 - 00:58.36] Fai nuova variabile la set di come sensitive o come segreta e poi incolli questo
+[00:58.80 - 01:05.52] Basta e poi lo togli dappertutto che c'hai un file sul tuo mecc con questa chiave la togli le chiavi che usi durante il
+[01:05.64 - 01:08.80] Development e le chiavi che usi su in produzione sono diverse
