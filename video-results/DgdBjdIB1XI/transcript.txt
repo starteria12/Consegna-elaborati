@@ -1,0 +1,26 @@
+[00:00.00 - 00:05.90] Anthropic ha appena dato a Cloud una cosa incredibile che lo rivoluziona completamente, cioè le mod.
+[00:05.90 - 00:14.10] Una mod è un piccolo plugin che cambia completamente come Cloud Code Lavora e queste sono le uniche 9 mod di cui hai bisogno.
+[00:14.10 - 00:24.40] La prima è Fort Optimizer, legge tutto il prompt che gli mandi e decide in automatico quale effort è meglio utilizzare per fare questo lavoro e quindi lo cambia in automatico.
+[00:24.40 - 00:38.00] La seconda, Brain Dump, va a prendere il tuo prompt disordinato che magari gli hai dettato con qualche applicazione, ti va a fare due o tre domande per capire meglio che cosa gli volevi dire e ti iscrive tutto il prompt secondo il framework ufficiale di Anthropic.
+[00:38.00 - 00:39.70] Altresoposto, where am I?
+[00:39.70 - 00:46.20] Bene, questa mod ti fa esattamente il backup costante di dove ti trovi il punto giusto, così da non perderti mai.
+[00:46.20 - 00:53.00] La quarta mod è Cash Clock, in pratica per chi non sapesse Cloud ha ogni messaggio e vi legge tutta quanta la chat,
+[00:53.00 - 00:56.90] ma una piccola cash che si esorrisce a me purtroppo dopo un'ora.
+[00:56.90 - 01:03.10] Allo scadeve del tempo, quindi dell'ora, manda un piccolo messaggio così da tenere sempre in caldo la tua cash.
+[01:03.10 - 01:12.30] La quinta è chat inventory e se già utilizzavi Cloud Code Work sai che ad essere trovavi un pannello dove vedevi esattamente tutto quello che faceva, che cosa utilizzava, eccetera eccetera.
+[01:12.30 - 01:16.60] Bene, questa mod porta la stessa identica logica anche app su Cloud Code.
+[01:16.60 - 01:18.30] La stessa mod è Reflect.
+[01:18.30 - 01:25.50] In pratica prende esattamente quello che tu gli dai, quindi le tue regole e le utilizza costantemente a seconda del progetto.
+[01:25.50 - 01:28.50] La settima mod è pazzesca e si chiama Screen Share.
+[01:28.50 - 01:35.80] Molto spesso capita che dobbiamo fare call con clienti oppure mandare dei video a registrati sul nostro schermo e sono presenti dei dati sensibili.
+[01:35.80 - 01:39.00] Questa mod li va semplicemente ad oscurare in automatico.
+[01:39.00 - 01:41.50] L'ottava mod, anche questa, è interessantissima.
+[01:41.50 - 01:43.60] Si chiama Switchboard e che cosa fa?
+[01:43.60 - 01:44.40] Semplicissimo.
+[01:44.40 - 01:50.60] Ti fa vedere esattamente tutte le mod che sono installate e le puoi attivare e disattivare con un semplice click.
+[01:50.60 - 01:55.40] La nonna non è proprio una mod ma è un programma open source e si chiama Good Night Have Fun.
+[01:55.40 - 02:01.20] In pratica impostiamo esattamente il limite dei token che vogliamo che utilizzi Cloud Code durante i lavori di nodi.
+[02:01.20 - 02:08.80] Ad esempio lo lasciamo lì, così da svegliarci senza trovarci con ad esempio tantissimi token utilizzati all'interno del nostro progetto.
+[02:08.80 - 02:13.80] Se sei interessata anche tu a tutte queste mod, commenta qui sotto quella parola mod.
+[02:13.80 - 02:20.80] Ti manderò direttamente in DM la dispensa completa con tutte queste mod come installale e come configurale per il tuo Cloud Code.
+[02:20.80 - 02:24.20] E se vuoi essere aggiornato sul mondo LLI, ovviamente seguimi.

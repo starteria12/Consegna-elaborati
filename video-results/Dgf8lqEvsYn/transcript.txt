@@ -1,0 +1,22 @@
+[00:00.00 - 00:02.68] Google just released a free AI tool
+[00:02.68 - 00:04.98] that makes your AI agent improve itself
+[00:04.98 - 00:07.08] every single time you use it.
+[00:07.08 - 00:08.60] It's called Harness 2.
+[00:08.60 - 00:10.12] It's built by Google Research
+[00:10.12 - 00:13.34] and it already has over 26,000 stars on GitHub.
+[00:13.34 - 00:15.30] It works with Codex and Cloud Code
+[00:15.30 - 00:17.52] and it's completely free and open source.
+[00:17.52 - 00:19.44] All you need to do is give it a task.
+[00:19.44 - 00:21.44] Now, it tries that same task,
+[00:21.44 - 00:22.80] but with different setups.
+[00:22.80 - 00:26.40] New instructions, new memory, new tools, new skills.
+[00:26.40 - 00:28.48] Then it compares all the results
+[00:28.48 - 00:30.16] and keeps whatever works best.
+[00:30.16 - 00:32.28] So boom, all those lessons it learned
+[00:32.28 - 00:35.16] creating that task are saved for the next time you run it.
+[00:35.16 - 00:38.72] So every new task you launch starts off 10 times smarter.
+[00:38.72 - 00:39.84] And the more you use it,
+[00:39.84 - 00:42.24] the smarter your agent gets at that task.
+[00:42.24 - 00:43.64] Comment AI and I'll send you
+[00:43.64 - 00:45.04] the full setup guide for this.
+[00:45.04 - 00:45.88] Cheers.
