@@ -1,0 +1,16 @@
+[00:00.00 - 00:03.50] Cloud Code can now make viral faceless videos from a single prompt.
+[00:03.50 - 00:06.90] This AI movie has 103 million views on YouTube
+[00:06.90 - 00:11.00] and someone on Github just built a whole production studio for it called Open Montage.
+[00:11.00 - 00:14.70] It already has over 80,000 stars and the moment you give it an idea
+[00:14.70 - 00:16.90] it'll research the story and write the script,
+[00:16.90 - 00:19.20] which it then uses to plan every single scene.
+[00:19.20 - 00:21.90] Then it generates the clips with a voiceover and music
+[00:21.90 - 00:25.10] and it edits everything into one finished film all on its own.
+[00:25.10 - 00:28.20] Now the cool part is that you can paste in any YouTube video you love
+[00:28.20 - 00:30.80] and it'll study the pacing, the scenes and the style
+[00:30.80 - 00:33.30] then pitch you fresh ideas in that same style.
+[00:33.30 - 00:36.40] And when the film is done, it'll even make a teaser, a social cut
+[00:36.40 - 00:39.20] and a thumbnail idea for your channel so you can just upload it.
+[00:39.20 - 00:42.40] Just paste the Github link into Cloud Code and ask it to install everything.
+[00:42.40 - 00:46.20] Then type slash reel with your idea and watch the storyboard fill in live.
+[00:46.20 - 00:47.90] Comment movie to get the full guide.
