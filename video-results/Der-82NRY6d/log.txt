@@ -1,0 +1,29 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/Der-82NRY6d/video.%(ext)s https://www.instagram.com/reel/Der-82NRY6d/
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/Der-82NRY6d/
+[Instagram] Der-82NRY6d: Checking post accessibility
+[Instagram] Der-82NRY6d: Downloading webpage
+[info] Der-82NRY6d: Downloading 1 format(s): 3
+[info] There are no subtitles for the requested languages
+[info] Writing video metadata as JSON to: /tmp/Der-82NRY6d/video.info.json
+[download] Destination: /tmp/Der-82NRY6d/video.mp4
+
+[download]   0.0% of    6.65MiB at  Unknown B/s ETA Unknown
+[download]   0.0% of    6.65MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    6.65MiB at  Unknown B/s ETA Unknown
+[download]   0.2% of    6.65MiB at   13.35MiB/s ETA 00:00  
+[download]   0.5% of    6.65MiB at    4.90MiB/s ETA 00:01
+[download]   0.9% of    6.65MiB at    6.13MiB/s ETA 00:01
+[download]   1.9% of    6.65MiB at    8.05MiB/s ETA 00:00
+[download]   3.7% of    6.65MiB at   12.30MiB/s ETA 00:00
+[download]   7.5% of    6.65MiB at   19.42MiB/s ETA 00:00
+[download]  15.0% of    6.65MiB at   32.02MiB/s ETA 00:00
+[download]  30.1% of    6.65MiB at   43.17MiB/s ETA 00:00
+[download]  60.1% of    6.65MiB at   43.11MiB/s ETA 00:00
+[download] 100.0% of    6.65MiB at   46.61MiB/s ETA 00:00
+[download] 100% of    6.65MiB in 00:00:00 at 8.85MiB/s   
+
+$ ffmpeg -loglevel error -i /tmp/Der-82NRY6d/video.mp4 -vf fps=0.8930,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/Der-82NRY6d/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/Der-82NRY6d/video.mp4 -vn -ac 1 -ar 16000 /tmp/Der-82NRY6d/audio.wav
+
