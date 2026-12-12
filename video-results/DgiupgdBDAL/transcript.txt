@@ -1,0 +1,16 @@
+[00:00.00 - 00:04.96] You can now find out why your last reel flopped using this simple Claude code plugin, and it's free.
+[00:04.96 - 00:06.40] Is it yay or nay?
+[00:06.40 - 00:10.56] I've used this method on my last 10 posts and got over 1.3 million views,
+[00:10.56 - 00:12.72] and I only have around 9,000 followers.
+[00:12.72 - 00:15.12] I found the repo. I'm going to upload this to Claude code.
+[00:15.12 - 00:17.52] We're going to use this video that completely flopped.
+[00:17.52 - 00:21.44] You paste in your numbers from insights, and it answers the questions that actually matter.
+[00:21.44 - 00:23.36] I'm going to upload my insights into Claude.
+[00:23.36 - 00:26.08] Why did people bail after the first three seconds?
+[00:26.08 - 00:28.56] Is your account being held back for unoriginal content?
+[00:28.56 - 00:30.80] It ran for a few minutes and here are the results.
+[00:30.80 - 00:32.48] This is really useful information.
+[00:32.48 - 00:34.16] Then it tells you exactly what to change,
+[00:34.16 - 00:37.52] and how to test the new version with a trial reel before you post it again.
+[00:37.52 - 00:40.88] But to take this a step further, I'm going to make a trial reel based on these insights.
+[00:40.88 - 00:42.24] Well, if you want to see those results,
