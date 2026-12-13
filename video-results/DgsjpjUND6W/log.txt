@@ -1,0 +1,29 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/DgsjpjUND6W/video.%(ext)s https://www.instagram.com/reel/DgsjpjUND6W/
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/DgsjpjUND6W/
+[Instagram] DgsjpjUND6W: Checking post accessibility
+[Instagram] DgsjpjUND6W: Downloading webpage
+[info] DgsjpjUND6W: Downloading 1 format(s): 3
+[info] There are no subtitles for the requested languages
+[info] Writing video metadata as JSON to: /tmp/DgsjpjUND6W/video.info.json
+[download] Destination: /tmp/DgsjpjUND6W/video.mp4
+
+[download]   0.0% of    5.00MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    5.00MiB at  Unknown B/s ETA Unknown
+[download]   0.1% of    5.00MiB at    4.53MiB/s ETA 00:01  
+[download]   0.3% of    5.00MiB at    3.02MiB/s ETA 00:01
+[download]   0.6% of    5.00MiB at 1003.80KiB/s ETA 00:05
+[download]   1.2% of    5.00MiB at    1.23MiB/s ETA 00:04
+[download]   2.5% of    5.00MiB at    1.69MiB/s ETA 00:02
+[download]   5.0% of    5.00MiB at    2.58MiB/s ETA 00:01
+[download]  10.0% of    5.00MiB at    4.13MiB/s ETA 00:01
+[download]  20.0% of    5.00MiB at    6.86MiB/s ETA 00:00
+[download]  40.0% of    5.00MiB at   11.82MiB/s ETA 00:00
+[download]  80.0% of    5.00MiB at   20.68MiB/s ETA 00:00
+[download] 100.0% of    5.00MiB at   24.86MiB/s ETA 00:00
+[download] 100% of    5.00MiB in 00:00:00 at 6.83MiB/s   
+
+$ ffmpeg -loglevel error -i /tmp/DgsjpjUND6W/video.mp4 -vf fps=0.5218,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/DgsjpjUND6W/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/DgsjpjUND6W/video.mp4 -vn -ac 1 -ar 16000 /tmp/DgsjpjUND6W/audio.wav
+
