@@ -1,0 +1,30 @@
+$ yt-dlp --no-playlist -f best[height<=1080]/best --write-info-json --write-subs --write-auto-subs --sub-langs all -o /tmp/Dg0RoDIiOLN/video.%(ext)s https://www.instagram.com/reel/Dg0RoDIiOLN/
+[Instagram] Setting up session
+[Instagram] Extracting URL: https://www.instagram.com/reel/Dg0RoDIiOLN/
+[Instagram] Dg0RoDIiOLN: Checking post accessibility
+[Instagram] Dg0RoDIiOLN: Downloading webpage
+[info] Dg0RoDIiOLN: Downloading 1 format(s): 3
+[info] There are no subtitles for the requested languages
+[info] Writing video metadata as JSON to: /tmp/Dg0RoDIiOLN/video.info.json
+[download] Destination: /tmp/Dg0RoDIiOLN/video.mp4
+
+[download]   0.0% of    8.68MiB at  534.85KiB/s ETA 00:16
+[download]   0.0% of    8.68MiB at  852.33KiB/s ETA 00:10
+[download]   0.1% of    8.68MiB at    1.27MiB/s ETA 00:06
+[download]   0.2% of    8.68MiB at  554.48KiB/s ETA 00:16
+[download]   0.3% of    8.68MiB at  812.51KiB/s ETA 00:10
+[download]   0.7% of    8.68MiB at    1.05MiB/s ETA 00:08
+[download]   1.4% of    8.68MiB at    1.47MiB/s ETA 00:05
+[download]   2.9% of    8.68MiB at    2.25MiB/s ETA 00:03
+[download]   5.8% of    8.68MiB at    3.65MiB/s ETA 00:02
+[download]  11.5% of    8.68MiB at    6.09MiB/s ETA 00:01
+[download]  23.0% of    8.68MiB at   10.50MiB/s ETA 00:00
+[download]  46.1% of    8.68MiB at   17.82MiB/s ETA 00:00
+[download]  92.2% of    8.68MiB at   27.08MiB/s ETA 00:00
+[download] 100.0% of    8.68MiB at   28.37MiB/s ETA 00:00
+[download] 100% of    8.68MiB in 00:00:00 at 16.48MiB/s  
+
+$ ffmpeg -loglevel error -i /tmp/Dg0RoDIiOLN/video.mp4 -vf fps=0.6830,scale=720:-2 -q:v 4 /home/runner/work/Consegna-elaborati/Consegna-elaborati/video-results/Dg0RoDIiOLN/frames/f_%03d.jpg
+
+$ ffmpeg -loglevel error -y -i /tmp/Dg0RoDIiOLN/video.mp4 -vn -ac 1 -ar 16000 /tmp/Dg0RoDIiOLN/audio.wav
+

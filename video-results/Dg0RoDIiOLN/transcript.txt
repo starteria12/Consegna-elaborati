@@ -1,0 +1,24 @@
+[00:00.00 - 00:01.64] Someone just open sourced Higgsfield,
+[00:01.64 - 00:04.40] and now the entire Cinema Studio is on GitHub for free.
+[00:04.40 - 00:06.68] What's crazy is this all comes from one developer.
+[00:06.68 - 00:08.12] His name is Anil Marcher,
+[00:08.12 - 00:10.64] and it already has 5,000 stars in its first week.
+[00:10.64 - 00:13.00] You've got four studios in one free app.
+[00:13.00 - 00:15.52] Image, video, lip sync, and this.
+[00:15.52 - 00:17.28] Cinema Studio, a straight mirror
+[00:17.28 - 00:19.24] of Higgsfield's camera modeling capabilities.
+[00:19.24 - 00:21.96] You get to pick your camera, lens, focal length,
+[00:21.96 - 00:23.84] and aperture to generate your shot.
+[00:23.84 - 00:25.50] It basically gives you a Hollywood camera
+[00:25.50 - 00:26.34] and your laptop.
+[00:26.34 - 00:27.64] There's also over 200 models,
+[00:27.64 - 00:28.64] everything you can think of,
+[00:28.64 - 00:31.16] from Seedance, to Kling, to Vio, to Sora.
+[00:31.16 - 00:32.00] It's all in here.
+[00:32.00 - 00:33.48] But there's no monthly subscription.
+[00:33.48 - 00:35.00] You plug in your own API key
+[00:35.00 - 00:36.96] so you only pay for what you generate.
+[00:36.96 - 00:38.92] There's no credit limit and no recurring bills.
+[00:38.92 - 00:40.72] I've been paying Higgsfield every month.
+[00:40.72 - 00:42.28] This guy just made it optional.
+[00:42.28 - 00:44.28] Comment open and I'll send you the link.
